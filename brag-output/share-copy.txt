@@ -1,0 +1,1 @@
+Galerinizde gizlenen birebir kopya fotoğrafları 3 aşamalı SHA-256 doğrulamasıyla sıfır hata ile bulun. TemizGaleri, en yüksek çözünürlüklü orijinali otomatik korur ve kopyaları Android Çöp Kutusu güvencesiyle temizler.
